@@ -2,8 +2,15 @@
 	"$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
 	"linter": {
 		"enabled": true,
+		"domains": {
+			"project": "recommended"
+		},
 		"rules": {
-			"recommended": true
+			"preset": "recommended",
+			"nursery": {
+				"noFloatingPromises": "on",
+				"noMisusedPromises": "on"
+			}
 		}
 	}
 }
