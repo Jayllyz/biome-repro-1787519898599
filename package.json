@@ -10,7 +10,7 @@
 		"ci": "biome ci"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.5.10"
+		"@biomejs/biome": "2.5.11"
 	},
 	"dependencies": {
 		"zod": "^4.4.3"
