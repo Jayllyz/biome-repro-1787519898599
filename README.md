@@ -4,7 +4,7 @@
 
 - Biome `2.5.11`
 - Node v24.19.0, macOS arm64
-- `zod` `^4.4.3`
+- `zod` `^4.5.4`
 
 ## Reproduce
 

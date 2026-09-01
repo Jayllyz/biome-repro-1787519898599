@@ -4,7 +4,7 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"format": "biome format .",
+		"format": "biome format --write .",
 		"lint": "biome lint",
 		"check": "biome check",
 		"ci": "biome ci"
@@ -13,6 +13,6 @@
 		"@biomejs/biome": "2.5.11"
 	},
 	"dependencies": {
-		"zod": "^4.4.3"
+		"zod": "^4.5.4"
 	}
 }

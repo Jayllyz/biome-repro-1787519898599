@@ -10,14 +10,14 @@
  * Remove the `Omit<...>` (use `Payload` directly) or remove the two
  * nursery rules and it drops to instant.
  */
-import * as z from 'zod/v4'
+import * as z from "zod/v4";
 
-const Schema = z.object({ id: z.number(), a: z.boolean() })
-type Payload = z.infer<typeof Schema>
-type SignPayload = Omit<Payload, 'a'>
+const Schema = z.object({ id: z.number(), a: z.boolean() });
+type Payload = z.infer<typeof Schema>;
+type SignPayload = Omit<Payload, "a">;
 
-declare function sign(payload: unknown): string
+declare function sign(payload: unknown): string;
 
 export function signJWT(payload: SignPayload): string {
-  return sign(payload)
+	return sign(payload);
 }
